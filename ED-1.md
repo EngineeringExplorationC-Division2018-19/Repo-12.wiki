@@ -15,3 +15,11 @@ A robot manufacturer is interested in coming up with a robot which can make patt
 | 10     | Whether it should draw different patterns?           |
 
 ## Considering the above questions and segregating the answers into objectives(o),constraints(C) and functions(F) is as follows:
+![](https://user-images.githubusercontent.com/42517608/49466430-0d46f580-f826-11e8-83a3-78646bd273bb.PNG)
+## List of design objectives:
+### 1.Portable  
+### 2.Affordable 
+### 3.Easy to use 
+### 4.Less Maintenance
+### 5.Used on any plane surface
+## Priority among various objectives is set through a technique called                              Pair-wise Comparison Chart (PCC):
