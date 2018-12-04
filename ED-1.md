@@ -1,6 +1,6 @@
 # Need statement:
 A robot manufacturer is interested in coming up with a robot which can make patterns on paper. The manufacturer is planning to include at least two patterns along with making it automated.
-# Questions  asked to client/users for arriving at objectives, constraints and functions:
+## Questions  asked to client/users for arriving at objectives, constraints and functions:
 |Q NO|QUESTIONS|
 |--------|------------------------------------------------------|
 | 1      | Should the robot be easy to maintain?                |
@@ -14,4 +14,4 @@ A robot manufacturer is interested in coming up with a robot which can make patt
 | 9      | How to elevate the robot?                            |
 | 10     | Whether it should draw different patterns?           |
 
-Considering the above questions and segregating the answers into objectives(o),constraints(C) and functions(F) is as follows:
+## Considering the above questions and segregating the answers into objectives(o),constraints(C) and functions(F) is as follows:
