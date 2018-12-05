@@ -65,4 +65,12 @@ https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact
 ### Jumper wires :150
 Total Price is Less than 3000
 
+# References:
+## Youtube.com
+### 1] Maker Faire wikipedia - https://en.wikipedia.org/wiki/Maker_Faire
+### 2] Der Kritzler robot - https://tinkerlog.com/2011/09/02/der-kritzler/
+### 3] Robo Rainbow - https://www.wired.com/2011/02/graffiti-robot-rainbows/
+### 4] http://dx.doi.org/10.1145/2639189.2639216 
+### 5]https://doi.org/10.1145/2901790.2901796
+### 6]https://github.com/Janwillemtv/drawbot
 
