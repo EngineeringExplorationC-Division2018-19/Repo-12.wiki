@@ -12,3 +12,4 @@
 
 ## The morphological chart by exploring the other alternative means of achieving the subfunctions are:
 
+![](https://user-images.githubusercontent.com/42517608/49495135-0781fc00-f888-11e8-8dfc-263db7a27405.PNG)
