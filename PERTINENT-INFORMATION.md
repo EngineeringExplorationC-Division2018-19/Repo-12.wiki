@@ -47,4 +47,4 @@ https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact
 ### 6]Arduino Mega 2560
 ### 7]L293D
 # Working principle:
-
+![](https://user-images.githubusercontent.com/42517608/49493539-82e0af00-f882-11e8-952e-aee8c998595a.PNG)
