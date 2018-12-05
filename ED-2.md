@@ -5,3 +5,4 @@
 
 ## List of inputs & outputs of the system and representing  black box model of the system is as follows:
 
+![](https://user-images.githubusercontent.com/42517608/49494762-bcb3b480-f886-11e8-8aae-9f05bb4a7f2c.PNG)
