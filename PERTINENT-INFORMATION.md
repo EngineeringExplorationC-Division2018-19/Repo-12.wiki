@@ -48,3 +48,21 @@ https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact
 ### 7]L293D
 # Working principle:
 ![](https://user-images.githubusercontent.com/42517608/49493539-82e0af00-f882-11e8-952e-aee8c998595a.PNG)
+# Observations:
+### 1.Cycloid drawing machine: No software are being installed but by using some motors.
+### 2.Duograph drawing machine by Joe Freedman :A gear driven wooden machine.
+### 3.Spirograph
+### 4.eDrawBot drawing machine. 
+# Cost of existing machines:
+### 1] ElerksMaker Laser engraving Machine Rs.12,662.34/-   BANGGOOD.COM
+### 2] 5 Axis Router Machine  Rs.10,00,000.00/-
+### 3] Cycloid Drawing Machine Higher dimension Spirograph $499.00
+# Cost Estimation:
+### DVD/CD drives(2):  500 x 2 =Rs 1000
+### Glue shooter: Rs 295
+### Arduino Mega 2560: Rs 950
+### L293D(Motor driver,2): 150 x 2 =Rs 300
+### Jumper wires :150
+Total Price is Less than 3000
+
+
