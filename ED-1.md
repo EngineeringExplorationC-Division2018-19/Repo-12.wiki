@@ -38,7 +38,7 @@ A robot manufacturer is interested in coming up with a robot which can make patt
 ### 3.Made up of cardboard
 ### 4.Atleast should draw 2 patterns in different sizes  
 ## Problem definition version 1.2
-### The robot should be made up of metal(DVD drives), costs less than Rs 4000,weights about less than 3.0kg and at least should draw 2 patterns in different sizes. 
+### The robot should be made up of metal(DVD drives), costs less than Rs 3500,weights about less than 3.0kg and at least should draw 2 patterns in different sizes. 
 ## List of functions:
 ### Can hold pen or pencil  
 ## Problem definition version 1.3
