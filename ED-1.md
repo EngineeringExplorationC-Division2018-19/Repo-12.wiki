@@ -44,4 +44,4 @@ A robot manufacturer is interested in coming up with a robot which can make patt
 ## Problem definition version 1.3
 ### The robot can hold both pen and pencil.
 ## Problem Definition phase:
- Design a plane drawing robot which is portable, affordable, less maintenance,automated and user friendly. The robot should cost around 3500-4000 rupees. The length should range between 50 to 70 cm in  width  and height 25 to 30cm with weight ranging between 2.5 to 3 kg. The robot can work on any plane surface and the robot can make different patterns on a given sheet of paper. The robot can hold pen or pencil and can paint in different coloured pens.
+### Design a plane drawing robot which is portable, affordable, less maintenance,automated and user friendly. The robot should cost around 3500-4000 rupees. The length should range between 50 to 70 cm in  width  and height 25 to 30cm with weight ranging between 2.5 to 3 kg. The robot can work on any plane surface and the robot can make different patterns on a given sheet of paper. The robot can hold pen or pencil and can paint in different coloured pens.
