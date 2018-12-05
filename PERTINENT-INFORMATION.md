@@ -28,3 +28,5 @@ https://www.kickstarter.com/projects/1765367532/cycloid-drawing-machine
         
 https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwipz6ef05vdAhWBPo8KHdujDOAQjRx6BAgBEAU&url=https%3A%2F%2Fmymodernmet.com%2Fmechanical-drawing-machine-james-nolan-gandy%2F&psig=AOvVaw2uY0vpzmaW-H83rvYxaEv4&ust=153595392967598
 
+![](https://user-images.githubusercontent.com/42517608/49492621-10ba9b00-f87f-11e8-94bb-bfa2cb97f2d0.PNG)
+
