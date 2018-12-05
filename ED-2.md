@@ -8,3 +8,7 @@
 ![](https://user-images.githubusercontent.com/42517608/49494762-bcb3b480-f886-11e8-8aae-9f05bb4a7f2c.PNG)
 
 ## The glass box representation of the above system is:
+![](https://user-images.githubusercontent.com/42517608/49494959-73179980-f887-11e8-9466-15c89877626b.PNG)
+
+## The morphological chart by exploring the other alternative means of achieving the subfunctions are:
+
