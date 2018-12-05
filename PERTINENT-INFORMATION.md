@@ -19,3 +19,12 @@ Company: Hasbro
 
 ### Hand- crank drawing machine
 The machine is gear driven and completely human powered. It is a simplified version.
+![](https://user-images.githubusercontent.com/42517608/49492015-8ec97280-f87c-11e8-993b-26d9baa9724c.PNG)
+
+Author :MIT Professor Carlo Ratti
+
+Links: 
+https://www.kickstarter.com/projects/1765367532/cycloid-drawing-machine
+        
+https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwipz6ef05vdAhWBPo8KHdujDOAQjRx6BAgBEAU&url=https%3A%2F%2Fmymodernmet.com%2Fmechanical-drawing-machine-james-nolan-gandy%2F&psig=AOvVaw2uY0vpzmaW-H83rvYxaEv4&ust=153595392967598
+
