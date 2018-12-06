@@ -8,6 +8,7 @@
 You will need something to attach it on Y axis, a flat surface. On that surface you will attach the servo motor (Z axis) and the pen base. Pen (or pencil) must be able to move up and down with the help of servo motor.
 
 # Flowchart
+![](https://user-images.githubusercontent.com/42517608/49568081-de2fa180-f955-11e8-9b2f-cf92cf14ca3a.png)
 
 # Electronic Circuit
 # 3d Model
