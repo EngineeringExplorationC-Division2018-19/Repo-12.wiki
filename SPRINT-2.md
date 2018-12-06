@@ -5,6 +5,8 @@
 
 ####  Drawing tool is attached to edge of servo motor to be precise at drawing. 
 
+You will need something to attach it on Y axis, a flat surface. On that surface you will attach the servo motor (Z axis) and the pen base. Pen (or pencil) must be able to move up and down with the help of servo motor.
+
 # Flowchart
 # Electronic Circuit
 # 3d Model
