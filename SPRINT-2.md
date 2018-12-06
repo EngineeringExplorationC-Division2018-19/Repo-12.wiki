@@ -1,4 +1,4 @@
-# Base setup for movement of Pen
+# Drawing
 ## Components identified are Servo motor,Drawing tool.
 ## Working
 ### Up and down movement of pen for drawing.
