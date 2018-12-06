@@ -12,7 +12,6 @@
    First disassembled DVD/Cd drive is used for horizontal movement & 2nd one for vertical movement.For that mount the DVD/CD drives such that the angle between them is 90 degrees. 
 # FlowChart
 ![](https://user-images.githubusercontent.com/42517608/49521102-aaf40080-f8ca-11e8-94ff-0e7c587b7cbb.PNG)
-# Electronic Circuit
 
 # 3d Model
 ![](https://user-images.githubusercontent.com/42517608/49537227-73974b00-f8ee-11e8-82ed-1a699ac48be3.png)
