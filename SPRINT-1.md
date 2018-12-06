@@ -3,7 +3,7 @@
 ### Components identified are DVD drives, Arduino mega 2560, L293D(motor driver).
 ### Working
 #### Front and back movement of base
-#### Right and left movement of base
+#### Right and left movement of top
    
    X and Y axes we will use two stepper motors and rails from dvd/cd drives and for the Z axis we will use a small servo motor that moves the pen up and down. For the mounting base we will use a small piece of plexiglass.
 
