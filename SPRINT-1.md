@@ -1,5 +1,5 @@
 # Sub-system 
-# Base setup for movement
+# Base setup for movement(Feed pattern)
 ### Components identified are DVD drives, Arduino mega 2560, L293D(motor driver).
 ### Working
 #### Front and back movement of base
